@@ -1,0 +1,21 @@
+Quantos segundos existe em uma hora ?|3600|Uma hora tem 60 minutos, um minuto tem 60 segundos, logo 60 x 60 = 3600.
+
+Quantos dias tem um ano bissexto ?|366|Num ano bissexto, e adicionado um dia extra no mes de fevereiro, que passa a ter 29 dias em vez dos 28. Isto acontece a cada 4 anos para compensar a diferença entre o ano solar e o ano civil.
+
+Qual a raiz quadrada de 144 ?|12|A raiz quadrada de 144 e 12 porque o numero 12, quando multiplicado por ele mesmo, resulta em 144.
+
+Quantos lados tem um dodecagono ?|12|A palavra "dodecagono" vem do grego, onde "dodeca" significa 12 e "gono" significa lado.
+
+Qual o valor de (pi) arredondado a duas casas decimais ?|3.14|Para calculos mais simples, e comum arredonda-lo para 3,14, ou seja a duas casas decimais.
+
+Quantos centimetros ha em um metro ?|100|O prefixo "centi-" representa um centesimo de unidade no Sistema Internacional de Unidades. Logo, 1 metro e igual a 100 centimetros.
+
+Quantos planetas existem no sistema solar atualmente ?|8|Anteriormente, em 2006, havia 9 planetas, todavia Plutao foi reclassificado como "planeta anao".
+
+Qual o resultado de 7 multiplicado por 8 ?|56|Devido a ser uma operacao de adicao repentina, neste caso estamos a somar 7 repentinamente 8 vezes, logo o resultado de 56.
+
+Qual o numero atomico do oxigenio ?|8|Um atomo de oxigenio tem 8 protons no seu nucleo, logo o numero atomico do oxigenio e 8.
+
+Quantos minutos ha em um dia ?|1440|Uma hora tem 60 minutos, um dia tem 24 horas, logo 24 x 60 = 1440
+
+Quantos continentes existem no planeta Terra ?|7|Existem 7 continentes no planeta Terra: Africa, Antartica, Asia, Europa, America do Norte, America do Sul e Oceania
